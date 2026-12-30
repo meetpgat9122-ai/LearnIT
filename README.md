@@ -53,7 +53,7 @@ Follow these steps **in order**.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/ssb-ctrl/NoteWise.git LearnIT
+git clone https://github.com/ssb-ctrl/LearnIT.git LearnIT
 cd LearnIT
 ```
 
